@@ -1,0 +1,65 @@
+#navbar{
+    background-color: #9d58dd;
+}
+
+.carousel-caption {
+    text-align: right;
+}
+
+#container{
+    max-width: 960px;
+    border: solid 1px #ccc;
+}
+
+#idy {
+    padding: 80px 10%;
+}
+
+#idy h2 {
+  color: #fff;
+}
+
+#idy h2::after {
+  background: #fff;
+}
+
+.idy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.idy-card {
+  width: 230px;
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(183, 0, 255, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.idy-card:hover {
+  transform: translateY(-8px);
+}
+
+.idy-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.idy-card h3 {
+  padding: 15px 10px 5px;
+  font-size: 17px;
+  color: #023e8a;
+  margin-bottom: 0;
+}
+
+.idy-card p {
+  padding-bottom: 20px;
+  color: #777;
+  font-size: 14px;
+}
+
